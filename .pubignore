@@ -1,0 +1,11 @@
+# Build, tool, and coverage outputs (carried forward from .gitignore)
+.dart_tool/
+pubspec.lock
+doc/
+coverage/
+
+# Internal design documents and review reports
+docs/
+concepts_brief.md
+design_draft.md
+*_report.md
